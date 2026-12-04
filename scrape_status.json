@@ -1,0 +1,52 @@
+{
+  "run_id": "47419813074",
+  "run_url": "https://github.com/gilito11/casaTevaLeads/actions/runs/47419813074",
+  "generated_at": "2026-12-04T20:53:37+00:00",
+  "job_status": "success",
+  "bd_token": "success",
+  "portals": {
+    "wallapop": {
+      "step": "success",
+      "seen_3h": 88,
+      "new_3h": 1,
+      "zone_runs": 39,
+      "found": 921,
+      "found_avg_7d": 918,
+      "days_without_new": 0,
+      "max_days_without_new": 8
+    },
+    "habitaclia": {
+      "step": "success",
+      "seen_3h": 70,
+      "new_3h": 0,
+      "zone_runs": 39,
+      "found": 70,
+      "found_avg_7d": 70,
+      "days_without_new": 1,
+      "max_days_without_new": 14
+    },
+    "fotocasa": {
+      "step": "success",
+      "seen_3h": 87,
+      "new_3h": 3,
+      "zone_runs": 32,
+      "found": 930,
+      "found_avg_7d": 891,
+      "days_without_new": 0,
+      "max_days_without_new": 5
+    },
+    "milanuncios": {
+      "step": "success",
+      "seen_3h": 174,
+      "new_3h": 7,
+      "zone_runs": 2,
+      "found": 189,
+      "found_avg_7d": 181,
+      "days_without_new": 0,
+      "max_days_without_new": 6
+    }
+  },
+  "ok": true,
+  "problems": [],
+  "notified": 0
+}
